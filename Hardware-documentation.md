@@ -1,7 +1,7 @@
 
 # Existing interfaces
 
-The AmsToMqttBridge project has a brilliant wiki page summarizing the known relevant hardware projects at [https://github.com/gskjold/AmsToMqttBridge/wiki/hardware](AmsToMqttBridge hardware wiki].
+The AmsToMqttBridge project has a brilliant wiki page summarizing the known relevant hardware projects at [AmsToMqttBridge hardware wiki](https://github.com/gskjold/AmsToMqttBridge/wiki/hardware).
 
 The people at [amsleser.no](https://amsleser.no) have constructed a device [POW-K+](https://amsleser.no/hjem/1-pow-k-kamstrup.html), with is very close to what we probably want.
 
