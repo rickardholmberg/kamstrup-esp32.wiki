@@ -30,4 +30,6 @@ Option 3 requires more custom electronics, but gets access to enough power and a
 The specification for the port can be found in the document
 [5512-2584_EN_C1_OMNIPOWER HAN interface specification.pdf](https://github.com/rickardholmberg/kamstrup-esp32/files/10455081/5512-2584_EN_C1_OMNIPOWER.HAN.interface.specification.pdf). The main features are that it is a 2x3 pin port with 4.15V 75mA VCC and 3.3V signalling. The POW-K+ card uses a 1F supercap to cover for power usage spikes, and presumably goes into low-power mode to recharge. 
 
+# ESP32
+[ESP32­WROOM­32E Data sheet](https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf)
 
