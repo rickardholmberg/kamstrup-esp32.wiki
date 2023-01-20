@@ -1,6 +1,9 @@
-# BoM
+![circuit 2](https://user-images.githubusercontent.com/1131182/213643594-ad1a67f4-1548-4038-9ea4-d422263512bb.png)
 
+
+# BoM
 * Low-dropout voltage regulator [LF33CV](https://se.farnell.com/stmicroelectronics/lf33cv/ic-v-reg-ldo-3-3v-to-220-3/dp/9755322)
+* 0.1uF input capacitor for Voltage Supervisor
 * 0.1uF input capacitor for LDO
 * 2.2uF electrolytic output capacitor for LDO
 * Supercap for power backup, -40C to 60C, 1F, 5.5V, [DDL105S05F1JRRDAPZ](https://se.farnell.com/samxon/ddl105s05f1jrrdapz/cap-1f-5-5v-double-layer-radial/dp/2800112)
