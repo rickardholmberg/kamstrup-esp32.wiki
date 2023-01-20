@@ -1,5 +1,4 @@
-![circuit 2](https://user-images.githubusercontent.com/1131182/213643594-ad1a67f4-1548-4038-9ea4-d422263512bb.png)
-
+![circuit 3](https://user-images.githubusercontent.com/1131182/213644109-348a07eb-c928-4619-90d2-797ffbfd16e8.png)
 
 # BoM
 * Low-dropout voltage regulator [LF33CV](https://se.farnell.com/stmicroelectronics/lf33cv/ic-v-reg-ldo-3-3v-to-220-3/dp/9755322)
